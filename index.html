@@ -206,7 +206,7 @@
       <article class="page project" id="hexapod"
          data-title="Hexapod Research" data-stage="active"
          data-skills="electrical software research"
-         data-card-img="images/" data-card-sub="Making a spider robot walk">
+         data-card-img="images/8-12-26/sc.png" data-card-sub="Making a spider robot walk">
          <header class="project-head">
             <p class="crumb"><a href="#projects">projects</a> /</p>
             <div class="project-title">
@@ -215,28 +215,33 @@
             </div>
             <div class="status">
                <span class="status-label">status</span> <time datetime="2026-11-16">17 Nov 2026</time>
-               <p>Accepted into scholarship, starting work in December!</p>
+               <p>Accepted into scholarship, have begun research!</p>
             </div>
          </header>
          <p>
-            I was accepted into the Adelaide University Summer Research Scholarship, where I will be working under APrf David Harvey in the
+            I was accepted into the Adelaide University Summer Research Scholarship, where I will be working in the
             Space Robtics Lab (SPIRAL). The focus of the research will be improving on the locomation and gait control previously developed for 
             the 2023 honours project Arachnida, which is a semi-autonomous hexapod for cave exploration and mapping. The previous team 
           utilised the open-SHC heaxpod 
-            gait software from CSIRO, and implemented (among other things) on an energy-based gait controller which switches the gait of the robot 
+            gait software from CSIRO, and implemented (among other things) an energy-based gait controller which switches the gait of the robot 
             depending on power consumption (which gives information about the difficulty of terrain). I will be (hopefully), spend my first few weeks 
             gaining familiarity with the system, and performing a small literature review; this will be followed by the Christmas break which I will try and use 
             to finish setting up a quality simulation. The data of this simulation will then allow me to inform, experimental design to be able to quantify the 
             effectiveness of different gait patterns/parameters.
          </p>
          <div class="pics">
+            <video src="images/8-12-26/IMG_1842.mp4" controls preload="metadata" playsinline title="First steps"></video>
+            <video src="images/8-12-26/IMG_1856.MP4" controls preload="metadata" playsinline title="Beginnings of a GUI + Digital Twin"></video>
+            <img loading="lazy" src="images/8-12-26/IMG_1846.JPEG" alt="Cavex when it is asleep">
             
          </div>
 
          <ul class="link-list">
-            <li><a href=""></a> 
+            <li><a href="https://github.com/csiro-robotics/syropod_highlevel_controller">Basis repo for legged locomotion</a> 
             </li> 
-            <li><a href="images/"></a> 
+            <li><a href="https://github.com/Lichtblick-Suite/lichtblick">Webviz fork, ROS visualisation - cant believe I didn't know about this 
+               earlier.
+            </a> 
                </li>
          </ul>
       </article>
@@ -505,6 +510,7 @@
       <!-- ===================================================== -->
       <!-- ======================== LOG ======================== -->
       <!-- ===================================================== -->
+      
       <section class="page h-feed" id="log" data-title="log">
          <h2 class="p-name">log</h2>
          <p style="text-align:center">not a blog</p>
@@ -512,6 +518,24 @@
 
          <div id="updates">
             <!-- NEW UPDATES GO HERE. order doesn't matter, they get sorted by data-date. -->
+            <article class="update" data-date="2026-12-08" data-about="hexapod">
+               <h4>Summer Research</h4>
+               <p>
+                I have started my summer research in the space robotics lab! Very exciting. Working on an exisiting hexpod platform, I currently
+                have two main goals: develop the platform into a reliable and useful research platform for legged locomation, and perform my own research
+                using the improved platform. The first is going very well and I am currently doing broad research to narrow ideas for the second. The biggest
+                problem right now is working out the benefit of 'statically stable' platforms like hexapods, as most of the research seems to moved to 
+                'unstable' platforms like bipeds and quadrepeds. Still, I am sure there is a benefit that can be leveraged with a multilegged platform.
+               </p>
+               <p>
+                  At the very least this is much more enjoyable then my previous internship and I am learning alot which I like.
+               </p>
+               <div class="pics">
+                  <img loading="lazy" class="solo" src="images/8-12-26/sc.png" alt="GUI + Digital Twin I made in the first couple of days">
+               </div>
+            </article>
+
+
              <article class="update" data-date="2026-11-25">
                <h4>Running AdBlocker on my shitty 2010 laptop</h4>
                <p>
